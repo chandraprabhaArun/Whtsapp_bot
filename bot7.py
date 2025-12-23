@@ -23,7 +23,7 @@ except ImportError:
     print("webdriver-manager not found. Install with: pip install webdriver-manager")
 
 # ====================== CONFIGURATION ======================
-GEMINI_API_KEY = "AIzaSyASLQh8wzyM8McHqZXGkwpsfTgprBjwRvg"
+GEMINI_API_KEY = "add key"
 CONTACT_NAME = "Chatbot"
 IMAGE_URL = "https://picsum.photos/800/600?random=300"  # Any public image URL
 LOG_FILE = "whatsapp_chat_log.json"
